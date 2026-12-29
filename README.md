@@ -1,75 +1,96 @@
 <p align="center"><img src="icon.png" width="128" alt="Wisp"></p>
 
 <h1 align="center">Wisp</h1>
-<p align="center">Shows where your eyes are looking, right on your screen.</p>
+<p align="center">Show where you’re looking with a click-through bubble.</p>
 
-Wisp is a small Windows tray app for the Tobii Eye Tracker 5. It draws a bubble where you look, on top of whatever
-you're doing. Clicks go straight through it.
-
-Tobii Ghost can show a preview like this too, but getting to it took three apps. Wisp reads the tracker itself, so
-one shortcut is enough.
+Wisp runs in the Windows tray and reads your Tobii Eye Tracker 5 directly. Press **Ctrl+Alt+G** or click
+the tray icon to show or hide the bubble. Your clicks pass through it to the game or app underneath.
 
 ## Install
 
-Install Wisp from FrozenKingdom or OneStop, or download the file ending in `_x64-setup.exe` from the
-[latest release](https://github.com/ShadowHexYT/Wisp-releases/releases/latest) and run it.
-Install Tobii Game Hub or Tobii Ghost before connecting Wisp to your tracker.
+Find **Wisp** under **Apps** in FrozenKingdom or OneStop. You can also download the Windows installer
+ending in `_x64-setup.exe` from the [latest release](https://github.com/ShadowHexYT/Wisp-releases/releases/latest).
 
-## Use it
+## Set up your tracker
 
-- Press **Ctrl+Alt+G**, or left-click the tray icon, to show or hide the bubble.
-- Right-click the tray icon to open the window, open Tobii Ghost, or quit. Closing the window keeps Wisp in the tray.
-- In the window, pick the look (Bubble, Ring, Glow or Dot), color, size, opacity and smoothing. The preview at the top
-  follows your eyes.
-- You can also change the shortcut, have the bubble show when Wisp opens, and start Wisp with Windows.
-- With more than one screen, set **Screen** to the one your tracker is mounted on. It starts on your main screen.
-- **Calibration > Fine-tune with Wisp** makes the bubble more accurate. You look at 25 dots and press Space or click at
-  each one, which takes about two minutes.
-  Afterward you can try the new and the old one and keep either. Set **Screen curve** first (800R, 1000R...). It only changes Wisp's bubble, not games. Do it again if you move the tracker or your chair.
-- **Fix a spot**: if the bubble is a little off, look at the mouse pointer and press **Ctrl+Alt+F**. Green means it learned
-  that spot, orange means try again. The Calibration menu can undo the last one or forget them all.
-- **Learn from my clicks**: people look at what they click, so Wisp uses your clicks to correct small shifts by itself. It
-  ignores games that hide the mouse pointer. You can turn it off in the Calibration menu.
-- **Hide it from me, show it on stream** takes the bubble off your screen and opens a hidden window, "Wisp Stream View",
-  with your screen plus the bubble. Share that window in your stream app. Choose the sound separately, because the
-  window has none.
-- Wisp looks for a new version when it starts and every hour. Press **Update** at the top of the window to install it, or
-  pick **Check for updates** in the three-dot menu.
-- If Tobii Ghost is installed, Wisp copies its shape, color, size, opacity and smoothing the first time it opens. The
-  three-dot menu can copy them again.
+You’ll need 64-bit Windows 10 or 11, a Tobii Eye Tracker 5, the Tobii driver and service, and either Tobii Game Hub
+or Tobii Ghost installed. Wisp uses a file from Game Hub or Ghost. You can leave both apps closed.
 
-## What it needs
+1. Open Wisp. Use the resolution above the preview to choose the screen with your tracker. Wisp follows
+   your main display until you choose a specific one.
+2. In **Tracking**, check **Screen curve**. Choose the radius printed in your monitor’s specs if the automatic
+   choice is off. The viewing distance is an estimate.
+3. If you haven’t calibrated the tracker, choose **Fine-tune** and then **Redo Tobii’s calibration**.
+   Wisp opens Tobii’s tool or Tobii Experience.
 
-- Windows 10 or 11, 64-bit, and a Tobii Eye Tracker 5.
-- Tobii's driver software, with the Tobii service running.
-- **Tobii Game Hub or Tobii Ghost installed.** Wisp needs a file from one of them to talk to the tracker. Neither has
-  to be open.
-- A calibrated tracker. **Calibration > Redo Tobii's calibration** starts Tobii's own tool. It comes with Game Hub; without it, Tobii Experience opens instead.
+## Use Studio
 
-## Limits
+Right-click the tray icon and choose **Open Wisp**. Closing the window leaves Wisp in the tray.
+Use **Ctrl+1**, **Ctrl+2** and **Ctrl+3** to switch tabs.
 
-- The bubble can't appear over games in exclusive fullscreen. Use borderless or windowed mode.
-- In OBS, display capture sees the bubble. Game capture normally doesn't.
-- If Ghost's own preview is on too, you'll see two bubbles. Wisp tells you when that happens. Turn one off.
-- The bubble shows on one screen at a time.
-- The stream view shows everything on that screen, like sharing the whole screen does. Changing the Screen setting
-  closes it: turn it on again and share the new window.
+- **Bubble** lets you pick Bubble, Ring, Glow or Dot and change the color, size, opacity and smoothing.
+  Lower smoothing follows quick glances faster. If the tracker can’t see you, move your pointer over the preview
+  to try a look. The pointer only moves the preview.
+- **Tracking** shows your viewing distance and lets you manage screen curve, fixed spots and click learning.
+- **Settings** lets you choose a theme, try the alignment grid or a different background, and check for updates.
+  **Start in tray with Windows** starts Wisp quietly with the bubble hidden. **Show bubble on open** applies
+  when you launch Wisp normally.
+
+Click the shortcut next to the bubble button to change it. Use a function key or hold Ctrl or Alt with another key.
+The three-dot menu lets you save a favorite look, restore it or reset the bubble. If you use Ghost, Wisp can copy
+its look on first launch or from this menu.
+
+## Fine-tune a screen
+
+Wisp keeps a separate result and curve for each display. Fine-tuning changes the Wisp bubble only.
+Sit the way you normally do and choose **Fine-tune**.
+
+- **Fine-tune at my pace** waits for you to look at each dot and press Space or click.
+- **Hands-free fine-tuning** moves on when your gaze settles. You can still press Space or click to confirm.
+  If a dot is hard to reach, use **Skip this dot** or press **S** when offered.
+
+There are 25 positions and 35 looks, plus repeats when the outer dots disagree. The result shows the
+average error near the center and at the sides. Smaller numbers are better. Select a score or use the arrow keys
+to compare. Hold **V** to move the results out of the way. Choose **Keep new result** to save the new correction.
+Canceling leaves your saved result alone. You can turn it off and restore it later in **Tracking**.
+
+After fine-tuning, look at the mouse pointer and press **Ctrl+Alt+F** to fix a single spot.
+Green means Wisp saved it. Orange means try again. Use **Fixed spots** in **Tracking** to undo a fix or clear them.
+**Learn from clicks** uses small differences between your gaze and a visible pointer to adjust for how you’re
+sitting. Turning it off clears the current adjustment.
+
+## Share the bubble
+
+Turn on **Only show on stream** and share the window named **Wisp Stream View** in your streaming app.
+Viewers see **everything on the selected screen**, including notifications, plus the bubble when it’s on.
+Choose audio separately. You won’t see the bubble on your desktop while this mode is active.
+
+Hiding the bubble leaves the screen visible to viewers. Choose **Stop stream view** in the tray or turn off the switch
+to close Wisp’s capture, then stop sharing in your streaming app. If you switch screens, start a new stream view
+and share the new window.
+
+## Updates and troubleshooting
+
+Wisp checks for updates shortly after launch and every hour. Choose **Update** in the window or tray to install one.
+You can also choose **Check for updates** in **Settings**.
+
+- **Tracker offline** means you should check the USB connection and Tobii Service. For **Software missing**,
+  install Game Hub or Ghost. Wisp retries automatically.
+- **Screen missing** means your pinned display is unavailable. Reconnect it or choose another above the preview.
+- If you see two bubbles, turn off Ghost’s preview. If a game hides the bubble, use borderless or windowed mode.
+  OBS display capture can see the desktop bubble. Game capture usually can’t.
+- If the shortcut is already in use, choose another one in Studio.
+- If the bubble drifts, check the selected screen and its curve, then fine-tune again.
 
 ## Privacy
 
-Wisp processes live gaze on your PC and never sends it anywhere. Fine-tuning saves
-a correction and the numbers from its last 5 runs on this PC, in `%APPDATA%\app.wisp.desktop`. For each look at a dot, that includes
-up to about 2.5 seconds of what the tracker reported (gaze point, eye positions, head position). Where you click is only compared with where you look, and the last 24
-differences stay in memory. When the bubble is hidden and the
-window is closed or minimized, Wisp lets go of the tracker.
+Live gaze stays on this PC. Wisp holds about three seconds of recent samples in memory. It releases the tracker
+when the bubble is hidden and the window is closed or minimized, unless you’re fine-tuning.
 
-The only thing Wisp goes online for is checking GitHub for a new version and downloading it.
+Wisp stores settings, corrections and fixed spots under `%APPDATA%\app.wisp.desktop`. **Keep new result** saves
+the calibration to `calibrations.json` and retains details of up to five runs in `fine-tune-runs`, with the latest
+also in `last-fine-tune.json`. These include brief samples of gaze, eye positions and head pose around each dot.
+When upgrading, Wisp keeps the old `tuning.json` as a backup.
 
-## If something's wrong
-
-- **"Can't reach the eye tracker"**: check the USB cable, then check that the Tobii service is running in Windows
-  Services.
-- **"Wisp needs Tobii Game Hub or Tobii Ghost installed"**: install either one. Wisp keeps checking, so you don't need
-  to restart it.
-- **The shortcut does nothing**: another app may be using it. Pick a different one in the window.
-- **The bubble is off target**: check the Screen setting, then pick Calibration > Fine-tune with Wisp.
+Click learning keeps up to 24 differences in memory. The local diagnostic log includes summary error and adjustment
+figures. Wisp contacts GitHub to check for and download updates. Sharing a stream view is handled by the streaming app.
