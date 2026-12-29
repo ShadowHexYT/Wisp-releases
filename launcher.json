@@ -3,7 +3,7 @@
   "id": "wisp",
   "name": "Wisp",
   "type": "app",
-  "description": "See where you look with a click-through gaze bubble for the Tobii Eye Tracker 5 on Windows.",
+  "description": "Show where you look on your screen or stream with a click-through bubble for the Tobii Eye Tracker 5 on Windows.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
