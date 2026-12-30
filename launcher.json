@@ -3,7 +3,7 @@
   "id": "wisp",
   "name": "Wisp",
   "type": "app",
-  "description": "Show where you look on your screen or stream with a Tobii Eye Tracker 5. Check accuracy in nine dots and fine-tune ultrawide displays.",
+  "description": "Follow your gaze on screen or on stream with a Tobii Eye Tracker 5. Adjust smoothing, check accuracy with nine dots and fine-tune ultrawide displays.",
   "author": "Hunter",
   "asset": "_x64-setup.exe",
   "installArgs": [
