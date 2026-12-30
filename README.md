@@ -17,11 +17,13 @@ You’ll need 64-bit Windows 10 or 11, a Tobii Eye Tracker 5, the Tobii driver a
 or Tobii Ghost installed. Wisp uses a file from Game Hub or Ghost. You can leave both apps closed.
 
 1. Open Wisp. Use the resolution above the preview to choose the screen with your tracker. Wisp follows
-   your main display until you choose a specific one.
+   your main display until you choose a specific one. If Wisp can identify the tracked display, the screen menu
+   marks it **Tobii**. If that’s the wrong screen, choose **Fine-tune → Set up Tobii display**.
 2. In **Tracking**, check **Screen curve**. Choose the radius printed in your monitor’s specs if the automatic
    choice is off. The viewing distance is an estimate.
 3. If you haven’t calibrated the tracker, choose **Fine-tune** and then **Redo Tobii’s calibration**.
-   Wisp opens Tobii’s tool or Tobii Experience.
+   Wisp opens Tobii’s tool or Tobii Experience. A new Tobii calibration replaces the baseline for Wisp’s
+   corrections. Use an accuracy check first if you only want to see how well your setup works.
 
 ## Use Studio
 
@@ -40,6 +42,22 @@ Click the shortcut next to the bubble button to change it. Use a function key or
 The three-dot menu lets you save a favorite look, restore it or reset the bubble. If you use Ghost, Wisp can copy
 its look on first launch or from this menu.
 
+## Check accuracy
+
+Choose **Fine-tune → Check accuracy**. Before starting, look at the center and check the screen, curve and
+estimated distance. Look at each dot and press **Space** or click anywhere while still looking at it.
+Press **S** to skip. The check estimates where the bubble would land using your active correction and
+click adjustment. It never saves samples or changes your calibration.
+
+The nine dots measure average error in centimeters at the center, left and right. Lower is better. A dash
+means there wasn’t enough data. The combined side score needs readings from both sides. If one side is hard
+to reach, try sitting a little farther back and choose **Check again**. When you measure the same dots,
+the previous scores and estimated viewing distance stay on the card until you close the window. Wisp also
+flags a side where it often saw only one eye. Use the position you can comfortably keep while playing.
+
+[Tobii’s recommended screen sizes](https://help.tobii.com/hc/en-us/articles/209528789-Using-an-eye-tracker-on-a-larger-screen-than-recommended)
+go up to 30 inches for 21:9 displays. On wider panels, accuracy can fall off near the edges.
+
 ## Fine-tune a screen
 
 Wisp keeps a separate result and curve for each display. Fine-tuning changes the Wisp bubble only.
@@ -49,8 +67,13 @@ Sit the way you normally do and choose **Fine-tune**.
 - **Hands-free fine-tuning** moves on when your gaze settles. You can still press Space or click to confirm.
   If a dot is hard to reach, use **Skip this dot** or press **S** when offered.
 
-There are 25 positions and 35 looks, plus repeats when the outer dots disagree. The result shows the
-average error near the center and at the sides. Smaller numbers are better. Select a score or use the arrow keys
+On ultrawides, Wisp starts with 15 inner dots. When **Review now** appears, press **F** to review what
+you have, or continue to the edges. Wisp needs at least 12 inner dots covering all five columns to offer
+early review. Press **S** to skip a difficult outer dot and its repeat. **Esc** stops the run.
+
+The full pass covers 25 positions in 35 looks, plus repeats when outer readings disagree. On an ultrawide
+with a complete inner grid and too few outer dots, Wisp labels the sides unmeasured. The result
+estimates error by leaving one position out at a time. Select a score or use the arrow keys
 to compare. Hold **V** to move the results out of the way. Choose **Keep new result** to save the new correction.
 Canceling leaves your saved result alone. You can turn it off and restore it later in **Tracking**.
 
@@ -80,7 +103,8 @@ You can also choose **Check for updates** in **Settings**.
 - If you see two bubbles, turn off Ghost’s preview. If a game hides the bubble, use borderless or windowed mode.
   OBS display capture can see the desktop bubble. Game capture usually can’t.
 - If the shortcut is already in use, choose another one in Studio.
-- If the bubble drifts, check the selected screen and its curve, then fine-tune again.
+- If the bubble drifts, check the selected screen and its curve. Run **Check accuracy** before changing a saved result.
+- If the tracker disconnects during setup, leave the dots open. Wisp waits for a new reading on the current dot.
 
 ## Privacy
 
