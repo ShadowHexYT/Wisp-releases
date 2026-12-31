@@ -31,9 +31,10 @@ Right-click the tray icon and choose **Open Wisp**. Closing the window leaves Wi
 Use **Ctrl+1**, **Ctrl+2** and **Ctrl+3** to switch tabs.
 
 - **Bubble** lets you pick Bubble, Ring, Glow or Dot and change the color, size, opacity and smoothing.
-  Wisp holds the bubble steady while you read and speeds up when you look elsewhere. If it trails your eyes,
-  try 35–40% smoothing. Raise it if the bubble moves too much while you hold still. If the tracker can’t see
-  you, move your pointer over the preview to try a look. The pointer only moves the preview.
+  The bubble glides between readings, catches up on quick glances and holds steady while you read.
+  Try your current smoothing first, or start at 50%. Lower it for a quicker response or raise it for gentler
+  movement. You can change smoothing without recalibrating. If the tracker can’t see you, move your pointer
+  over the preview to try a look. The pointer only moves the preview.
 - **Tracking** shows your viewing distance and lets you manage screen curve, fixed spots and click learning.
 - **Settings** lets you choose a theme, try the alignment grid or a different background, and check for updates.
   **Start in tray with Windows** starts Wisp quietly with the bubble hidden. **Show bubble on open** applies
