@@ -77,6 +77,7 @@ The full pass covers 25 positions in 35 looks, plus repeats when outer readings 
 with a complete inner grid and too few outer dots, Wisp labels the sides unmeasured. The result
 estimates error by leaving one position out at a time. Select a score or use the arrow keys
 to compare. Hold **V** to move the results out of the way. Choose **Keep new result** to save the new correction.
+Wisp reuses earlier calculations to speed up review when you have multiple saved runs.
 Canceling leaves your saved result alone. You can turn it off and restore it later in **Tracking**.
 
 After fine-tuning, look at the mouse pointer and press **Ctrl+Alt+F** to fix a single spot.
@@ -93,6 +94,9 @@ Choose audio separately. You won’t see the bubble on your desktop while this m
 Hiding the bubble leaves the screen visible to viewers. Choose **Stop stream view** in the tray or turn off the switch
 to close Wisp’s capture, then stop sharing in your streaming app. If you switch screens, start a new stream view
 and share the new window.
+
+If the first picture or a frame transfer stalls for three seconds, Stream View goes black and retries on
+the selected screen. You can keep sharing the same window while Wisp reconnects.
 
 ## Updates and troubleshooting
 
